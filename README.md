@@ -10,7 +10,8 @@ Are you using the TSM command line (`dsmadmc`) to administer your TSM servers?
 Perhaps you are using two `dsmadmc` windows, one as a console and one to enter commands?
 And perhaps you have a whole bunch of TSM servers to manage?
 
-I had all of the above, and it resulted in having dozens of `dsmadmc` windows open all the time. That is why I wrote **T**he **F**acilitator **F**or **T**SM: now I can have lots of console sessions open without lots of windows cluttering up the desktop.
+I had all of the above, and it resulted in having dozens of `dsmadmc` windows open all the time. 
+That is why I wrote **T**he **F**acilitator **F**or **T**SM: now I can have lots of console sessions open without lots of windows cluttering up the desktop.
 
 There is still a lot of work to do, but a number of TSM administrators (including myself) have been using TFFT for their daily work for years now.
 
