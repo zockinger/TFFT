@@ -2,7 +2,7 @@
 
 **A command-line oriented user interface for the professional TSM administrator.**
 
-For IBM Tivoli Storage Manager / IBM Spectrum Protect (TSM / ISP).
+For IBM Tivoli Storage Manager / IBM Storage Protect (TSM / ISP / ADSM).
 
 ![TFFT screenshot](images/tfft-screenshot.png)
 
