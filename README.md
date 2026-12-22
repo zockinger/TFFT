@@ -1,10 +1,7 @@
-<p align="center">
-  <img src="images/zockinger-logo.gif" alt="Zockinger Technologies" width="337">
-</p>
-
 # TFFT – The Facilitator For TSM
 
 **A command-line oriented user interface for the professional TSM administrator.**
+
 For IBM Tivoli Storage Manager / IBM Spectrum Protect (TSM / ISP).
 
 ![TFFT screenshot](images/tfft-screenshot.png)
